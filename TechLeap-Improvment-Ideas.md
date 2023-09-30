@@ -7,3 +7,4 @@
 5. Weekly team social activity
 6. Monthly group mentoring
 7. New Skill lecture (every two weeks)
+8. Mentoring community members by elite team members. 
