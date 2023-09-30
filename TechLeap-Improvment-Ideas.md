@@ -1,4 +1,4 @@
-# New Ideas:
+## New Ideas:
 
 1. Elite Team (Team of 5)
 2. Three Months Internship for one Product
